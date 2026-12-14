@@ -44,6 +44,7 @@ For each mother, Glunova AI reports one of two outcomes:
 | **YES** | GDM predicted |
 | **NO**  | GDM not predicted |
 
+[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen?style=for-the-badge&logo=streamlit)](https://glunova-ai-bxutuqsuveerfifk5c4kll.streamlit.app/)
 ---
 
 ## Features
